@@ -12,9 +12,9 @@
 - 启动服务器，加载配置文件
 - 发送请求，后台处理请求
 
-![image-20200610154338366](/Users/dxm/Library/Application Support/typora-user-images/image-20200610154338366.png)
+![image-20200610154338366](https://github.com/Aminute/images/blob/master/image-20200610154338366.png)
 
-![image-20200610154450110](/Users/dxm/Library/Application Support/typora-user-images/image-20200610154450110.png)
+![image-20200610154450110](https://github.com/Aminute/images/blob/master/image-20200610154450110.png)
 
 在springmvc的各个组件中，处理器映射器、处理器适配器、视图解析器称为springmvc三大组件
 
@@ -91,26 +91,26 @@ public interface Converter<S, T> {
 
 - 返回类型为string时，配置视图解析器，返回到相对应的页面
 
-  ![image-20200612112737755](/Users/dxm/Library/Application Support/typora-user-images/image-20200612112737755.png)
+  ![image-20200612112737755](https://github.com/Aminute/images/blob/master/image-20200612112737755.png)
 
 - 返回类型为void时，默认会请求`请求路径.jsp`
 
-  ![image-20200611172713078](/Users/dxm/Library/Application Support/typora-user-images/image-20200611172713078.png)
+  ![image-20200611172713078](https://github.com/Aminute/images/blob/master/image-20200611172713078.png)
 
 **最后的return加上之后则不会执行后续代码**
 
 当然也可以进行重定向
 
-![image-20200611172950765](/Users/dxm/Library/Application Support/typora-user-images/image-20200611172950765.png)
+![image-20200611172950765](https://github.com/Aminute/images/blob/master/image-20200611172950765.png)
 
 - 返回值时ModelAndView
 
-  ![image-20200612113013825](/Users/dxm/Library/Application Support/typora-user-images/image-20200612113013825.png)
+  ![image-20200612113013825](https://github.com/Aminute/images/blob/master/image-20200612113013825.png)
 
 
 
 ##### 文件上传原理
 
-![image-20200615151500885](/Users/dxm/Library/Application Support/typora-user-images/image-20200615151500885.png)
+![image-20200615151500885](https://github.com/Aminute/images/blob/master/image-20200615151500885.png)
 
 
