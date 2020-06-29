@@ -17,3 +17,17 @@ Welcome to the - wiki!
 - 前端通过ajax请求来访问后端接口，将Model展示到View中即可
 - 前后端开发者只需要提前约定好接口文档，可以真正实现前后端的解耦合
 
+### linux常用命令
+```shell
+# 显示当前路径
+pwd
+# 查看端口占用
+lsof -i:3306
+netstat -tunlp | grep 3306
+#从上面的命令可以获取进程的pid 杀死进程
+kill 12345
+kill -9 12345  #强制杀死
+# chmod  rwx(421)  文件拥有者、群组、其他
+chmod 1.txt 777
+
+```
