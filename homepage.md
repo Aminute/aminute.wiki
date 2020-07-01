@@ -24,8 +24,8 @@ Welcome to the - wiki!
 pwd
 
 # 查看端口占用
-lsof -i:3306
-netstat -tunlp | grep 3306
+lsof -i:3306   #通过端口看进程
+netstat -tunlp | grep 12345   #通过进程看端口，pid
 
 #从上面的命令可以获取进程的pid 杀死进程
 kill 12345
