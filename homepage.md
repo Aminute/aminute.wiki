@@ -26,6 +26,7 @@ pwd
 # 查看端口占用
 lsof -i:3306   #通过端口看进程
 netstat  -anp  |grep 8080  #查看端口使用情况
+
 netstat -tunlp | grep 12345   #通过进程看端口，pid
 
 #从上面的命令可以获取进程的pid 杀死进程
@@ -40,4 +41,7 @@ top
 
 #移动文件或者改名
 mv
+
+#查看某个进程
+ps -ef | grep nginx
 ```
