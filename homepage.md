@@ -44,4 +44,8 @@ mv
 
 #查看某个进程
 ps -ef | grep nginx
+
+#查看所有进程信息
+ps -ef 
+ps aux
 ```
