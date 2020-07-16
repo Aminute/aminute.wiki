@@ -48,4 +48,7 @@ ps -ef | grep nginx
 #查看所有进程信息
 ps -ef 
 ps aux
+
+#显示文件内容
+cat file
 ```
