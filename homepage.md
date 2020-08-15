@@ -51,4 +51,8 @@ ps aux
 
 #显示文件内容
 cat file
+
+#显示日志文件中最多的6个ip地址
+grep -i -o -E "([0-9]{1,3}\.){3}[0-9]{1,3}" test1.txt | sort -n | uniq -c | sort -n -r | head -6
+https://blog.csdn.net/dream_188810/article/details/78228318
 ```
