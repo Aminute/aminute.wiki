@@ -1,8 +1,4 @@
-##### v-bind
-
-- 作用：动态绑定属性
-- 语法糖：`:`
-- v-bind和v-on的区别
-  - v-bind:用于设置HTML属性
-  - v-on:用来绑定HTML事件
-##### computed 计算属性
+# vue教程
+## 资源
+[bilibili网课](https://www.bilibili.com/video/BV1Zy4y1K7SH?p=40&spm_id_from=pageDriver&vd_source=329e2bd8aca98f0b78c584c641941ac2)
+## 知识点
