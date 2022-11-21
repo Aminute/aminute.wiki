@@ -19,10 +19,6 @@ Welcome to the - wiki!
 
 ### linux常用命令
 ```shell
-
-# 显示当前路径
-pwd
-
 # 查看端口占用
 lsof -i:3306   #通过端口看进程
 netstat  -anp  |grep 8080  #查看端口使用情况
@@ -48,9 +44,6 @@ ps -ef | grep nginx
 #查看所有进程信息
 ps -ef 
 ps aux
-
-#显示文件内容
-cat file
 
 #显示日志文件中最多的6个ip地址
 grep -i -o -E "([0-9]{1,3}\.){3}[0-9]{1,3}" test1.txt | sort -n | uniq -c | sort -n -r | head -6
